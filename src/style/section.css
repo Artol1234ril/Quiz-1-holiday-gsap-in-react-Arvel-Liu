@@ -1,0 +1,131 @@
+@import url(https://db.onlinewebfonts.com/c/3df90868b9a2eec4a3538e88d8b3b234?family=Aktiv+Grotesk+Ex);
+/* font-family: "Aktiv Grotesk Ex"; */
+@import url(https://db.onlinewebfonts.com/c/47636dc560627ac1a115fa1a35f8cf05?family=Aktiv+Grotesk+Ex+Bold);
+/* font-family: "Aktiv Grotesk Ex Bold"; */
+
+#section27 {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url("https://d3o31au25zfcly.cloudfront.net/newfileadmin/usp/xpad-30e/pc/sec4/bg-pc.webp");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.swiper-container {
+    position: relative;
+    width: 75.75vw;
+    max-width: 1888px;
+    height: 42vw;
+    max-height: 1075.2px;
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+    overflow: hidden;
+}
+
+.swiper-wrapper {
+    display: flex;
+    flex-direction: row;
+    width: fit-content;
+    height: 100%;
+    gap: 6rem;
+}
+
+.product-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10vw;
+    height: 100%;
+    width: 100%;
+    position: relative;
+}
+
+.product-text-container {
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    width: 65vw;
+}
+
+.product-text-container .title-text {
+    font-family: 'Aktiv Grotesk Ex Bold', sans-serif;
+    font-size: min(3.021vw, 77.338px);
+    line-height: min(3.646vw, 93.338px);
+    letter-spacing: 0.01vw;
+}
+
+.product-text-container .desc-text {
+    font-family: 'Aktiv Grotesk Ex', sans-serif;
+    font-size: min(1.042vw, 26.675px);
+    line-height: min(1.667vw, 42.675px);
+    letter-spacing: -0.005vw;
+}
+
+.product-image-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 70vw;
+}
+
+.product-image-container .card-background {
+    position: relative;
+}
+
+.product-image-container .card-background img {
+    width: 100%;
+    height: 19.111vw;
+    max-height: 489.242px;
+    bottom: 12.6%;
+}
+
+.product-image-container .product-content {
+    position: absolute;
+    top: 34%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.product-image-container .product-content img {
+    width: 41.771vw;
+    max-width: 1069.338px;
+    height: 26.094vw;
+    max-height: 668.006px;
+}
+
+.swiper-pagination {
+    position: absolute;
+    bottom: 2.9%;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5vw;
+    width: auto;
+    z-index: 10;
+}
+.swiper-pagination .swiper-pagination-bullet {
+    transition: 0.3s ease all;
+    background: #dadadd;
+    width: 0.928vw;
+    height: 0.928vw;
+    margin: 0 0.5vw;
+    border-radius: 10vw;
+}
+
+.swiper-pagination .swiper-pagination-bullet-active {
+    background-color: #fe9427;
+    width: 7.452vw;
+    height: 0.928vw;
+    border-radius: 10vw;
+}
